@@ -236,7 +236,3 @@ curl -s http://localhost:8083/connectors/sqlserver-accounts-source/status
 ## Security Note
 
 This is a local lab. It uses development credentials, insecure CockroachDB mode, and relaxed SQL Server connector TLS settings. Do not use these settings in production.
-
-## Interview Pitch
-
-I built a local CDC pipeline that captures SQL Server row-level changes with Debezium, streams them through Redpanda/Kafka, and mirrors them into CockroachDB using a Python consumer. I tested snapshots, inserts, updates, deletes, a 5/5/5 mutation batch, and a 10,000-row load test end to end. The project demonstrates hands-on data platform reliability, CDC troubleshooting, event-driven migration patterns, and operational validation.
