@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+*.log
+
+# Local database/container state
+cockroach-data/
+data/
+tmp/
